@@ -78,22 +78,29 @@ body {
     .navbar-burger {
         display: block;
     }
+
+    .main-section {
+        margin: 0px !important;
+    }
+
+    .main-section {
+        height: fit-content !important;
+    }
 }
 
 
 /* Main Section */
 .main-section {
-    height: 100vh;
-    /* or 100% if parent has fixed height */
+    height: 100%;
     margin: 20px;
 }
 
 .main-box {
     width: 100%;
-    height: 100vh;
-    /* or 100% if parent has fixed height */
+    height: 100%;
     background: #2B414F;
-    border-radius: 8px !important;
+    border-top-left-radius: 8px !important;
+    border-top-right-radius: 8px !important;
 }
 
 .card-heading {
@@ -108,6 +115,7 @@ body {
 
 .padding {
     padding: 12px;
+    /* background: #2B414F; */
 }
 
 label {
