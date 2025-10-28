@@ -60,35 +60,6 @@ body {
     display: none;
 }
 
-@media (max-width: 768px) {
-    .header-title {
-        font-size: 0.9rem;
-    }
-
-    .header-right span,
-    .tooth-logo {
-        display: none;
-        /* hide username on small screens */
-    }
-
-    .user {
-        margin: 0px;
-    }
-
-    .navbar-burger {
-        display: block;
-    }
-
-    .main-section {
-        margin: 0px !important;
-    }
-
-    .main-section {
-        height: fit-content !important;
-    }
-}
-
-
 /* Main Section */
 .main-section {
     height: 100%;
@@ -151,6 +122,7 @@ input{
 
 .buttons .btn {
     width: 160px;
+    min-width: 140px;
 }
 
 #cancel_btn {
@@ -162,7 +134,6 @@ input{
 #submit_btn{
     background: #295BFF;
     color: #FFFFFF;
-    margin-left: 16px;
 }
 
 /* Focused state */
@@ -250,4 +221,35 @@ input{
 
 .checkbox_div{
     padding: 8px 12px !important;
+}
+
+
+
+/* Media */
+@media (max-width: 768px) {
+    .header-title {
+        font-size: 0.9rem;
+    }
+
+    .header-right span,
+    .tooth-logo {
+        display: none;
+        /* hide username on small screens */
+    }
+
+    .user {
+        margin: 0px;
+    }
+
+    .navbar-burger {
+        display: block;
+    }
+
+    .main-section {
+        margin: 0px !important;
+    }
+
+    .main-section {
+        height: fit-content !important;
+    }
 }
