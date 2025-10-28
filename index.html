@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Header Example</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="assets/css/index.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="custom-header">
+        <div class="container-fluid">
+            <div class="d-flex justify-content-between align-items-center">
+                <!-- Left section -->
+                <div class="d-flex align-items-center">
+                    <img src="assets/img/company_logo.png" alt="Logo" class="header-logo">
+                </div>
+
+                <!-- Right section -->
+                <div class="header-right">
+                    <div class="user d-flex align-items-center">
+                        <img src="assets/img/person.png" alt="Profile" class="profile-img">
+                        <span>Dr. John Doe
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 7.5L10 12.5L15 7.5" stroke="#8E8F8F" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                    </div>
+                    <img src="assets/img/image.png" alt="Secondary Logo" class="tooth-logo">
+
+                    <svg class="navbar-burger" width="19" height="13" viewBox="0 0 19 13" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0.5 6.5H18.5M0.5 0.5H18.5M0.5 12.5H18.5" stroke="#466A81" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <section class="main-section">
+        <div class="main-box card">
+            <div class="padding card-heading">
+                <h2 class="fw-semibold">Create Your Profile</h2>
+            </div>
+            <div class="padding">
+                <label class="form-label-text">Your Name</label>
+                <div class="row">
+                    <div class="col-md-6">
+                        <input type="text" class="input-box" placeholder="First Name">
+                    </div>
+                    <div class="col-md-6">
+                        <input type="text" class="input-box" placeholder="Last Name">
+                    </div>
+                </div>
+            </div>
+            <div class="padding">
+                <label class="form-label-text">Contact Details</label>
+                <div class="row">
+                    <div class="col-md-6">
+                        <input type="text" class="input-box" placeholder="First Name">
+                    </div>
+                    <div class="col-md-6">
+                        <input type="text" class="input-box" placeholder="Last Name">
+                    </div>
+                </div>
+            </div>
+            <div class="padding">
+                <label class="form-label-text">Select Primary Role</label>
+                <div class="row mt-3">
+                    <div class="col-md-6">
+                        <label class="text-white">Role</label>
+                        <select class="form-select custom-select">
+                            <option selected disabled>Select</option>
+                                <optgroup label="Specialist">
+                                    <option>Owner</option>
+                                    <option>Partner</option>
+                                    <option>Associate</option>
+                                </optgroup>
+                                <optgroup label="Others">
+                                    <option>Hygienist</option>
+                                    <option>Practice Success Director</option>
+                                    <option>Strategic Growth Partner</option>
+                                    <option>Treatment Consultant</option>
+                                    <option>Custom Role</option>
+                                </optgroup>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="text-white">Specialty Type</label>
+                        <select class="form-select custom-select">
+                            <option selected disabled>Select</option>
+                            <option>Periodontist</option>
+                            <option>Endodontist</option>
+                            <option>Oral Surgeon</option>
+                            <option>Prosthodontist</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="padding checkbox_div d-flex align-items-center">
+                <input type="checkbox" value="1" class="custom-checkbox me-2"> <span class="text-white">is this user a producer?</span>
+            </div>
+            <div class="padding">
+                <label class="form-label-text">Select Location</label>
+                <div class="row">
+                    <div class="col-md-6">
+                        <select class="form-select custom-select">
+                            <option selected disabled>Select</option>
+                            <option>India</option>
+                            <option>USA</option>
+                            <option>Canada</option>
+                            <option>Japan</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <select class="form-select custom-select">
+                            <option selected disabled>Select</option>
+                            <option>India</option>
+                            <option>USA</option>
+                            <option>Canada</option>
+                            <option>Japan</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="padding buttons">
+                <div class="row">
+                    <div class="col-md-12">
+                        <button type="button" class="btn btn-md" id="cancel_btn">Cancel</button>
+                        <button type="button" class="btn btn-primary btn-md" id="submit_btn">Submit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
